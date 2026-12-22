@@ -1,0 +1,19 @@
+{
+  "name": "Hodos Tagesbericht V7 Test",
+  "short_name": "Hodos V7 Test",
+  "description": "Tägliche Fahrerberichte / Rapoarte zilnice șoferi",
+  "start_url": "./index-test-v7.html",
+  "scope": "./index-test-v7.html",
+  "display": "standalone",
+  "background_color": "#edf2f7",
+  "theme_color": "#17365d",
+  "icons": [
+    {
+      "src": "icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ],
+  "id": "./index-test-v7.html"
+}
